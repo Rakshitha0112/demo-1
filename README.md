@@ -1,1 +1,1 @@
-# demo-1
+this is about git reset command# demo-1
